@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Rowerowy Mleczarz — banery (OLX 1366×210, FB cover 820×312)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Pacifico&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sciana:#f2ecda; --lamperia:#8fb4bf; --lamperia-ciemna:#5d8794;
+    --emalia:#28566b; --czerwien:#c0392b;
+  }
+  body{background:#444;margin:0;padding:30px;font-family:system-ui,sans-serif;color:#eee}
+  .opis{max-width:900px;margin:0 auto 16px;font-size:14px;line-height:1.5}
+  .opis code{background:#333;padding:1px 6px;border-radius:3px}
+
+  .baner{
+    background:
+      linear-gradient(180deg, var(--lamperia) 0%, var(--lamperia) 84%, var(--lamperia-ciemna) 84%, var(--lamperia-ciemna) 87%, var(--lamperia) 87%);
+    display:flex;align-items:center;overflow:hidden;
+    margin:0 auto 40px;box-shadow:0 10px 30px rgba(0,0,0,.5);
+  }
+  .olx{width:1366px;height:210px;gap:34px;padding:0 44px}
+  .fb {width:820px;height:312px;gap:28px;padding:0 36px}
+
+  .emblemat{flex:0 0 auto}
+  .olx .emblemat svg{width:176px;height:176px}
+  .fb  .emblemat svg{width:230px;height:230px}
+
+  .teksty{flex:1 1 auto;min-width:0}
+  .neon{
+    font-family:'Pacifico',cursive;color:#fffdf5;line-height:1.3;
+    padding-bottom:.3em; /* zapas na ogonki Pacifico (y, j, g) */
+    text-shadow:0 0 6px rgba(255,253,230,.9),0 0 18px rgba(255,240,180,.55),0 2px 0 rgba(0,0,0,.15);
+  }
+  .olx .neon{font-size:64px}
+  .fb  .neon{font-size:52px}
+  .sub{
+    font-family:'Oswald',sans-serif;text-transform:uppercase;color:#f4f8f6;
+    letter-spacing:4px;margin-top:8px;
+  }
+  .olx .sub{font-size:19px}
+  .fb  .sub{font-size:16px;letter-spacing:3px}
+
+  .telefon{
+    flex:0 0 auto;background:var(--czerwien);color:#fff;border:3px solid #fffdf5;
+    border-radius:6px;padding:16px 26px;font-family:'Oswald',sans-serif;font-weight:600;
+    font-size:30px;letter-spacing:2px;box-shadow:4px 5px 0 rgba(0,0,0,.25);white-space:nowrap;
+  }
+  .telefon small{display:block;font-size:13px;letter-spacing:3px;font-weight:500;opacity:.9}
+  .fb .telefon{font-size:26px;padding:12px 20px;margin-top:14px;display:inline-block}
+</style>
+</head>
+<body>
+
+<p class="opis">
+  Zrzut pixel-perfect: otwórz DevTools (F12), zaznacz w drzewku element z klasą <code>olx</code> lub <code>fb</code>,
+  prawy klik → <strong>Capture node screenshot</strong> (Chrome/Edge). Wynikowy PNG ma dokładnie 1366×210 / 820×312 px.
+</p>
+
+<!-- ═══ BANER OLX 1366×210 ═══ -->
+<div class="baner olx">
+  <div class="emblemat"><!-- emblemat inline (fonty nie ładują się w <img>) -->
+    <svg viewBox="0 0 512 512">
+      <style>
+        .otok{font-family:'Oswald',sans-serif;font-weight:600;fill:#f2ecda;letter-spacing:4px}
+        .mleko-napis{font-family:'Pacifico',cursive;fill:#c0392b}
+      </style>
+      <circle cx="256" cy="256" r="252" fill="#28566b"/>
+      <circle cx="256" cy="256" r="246" fill="none" stroke="#f2ecda" stroke-width="4"/>
+      <circle cx="256" cy="256" r="160" fill="#f2ecda"/>
+      <circle cx="256" cy="256" r="160" fill="none" stroke="#c0392b" stroke-width="5"/>
+      <circle cx="256" cy="256" r="152" fill="none" stroke="#28566b" stroke-width="2"/>
+      <defs>
+        <path id="g1" d="M 256 256 m -200 0 a 200 200 0 1 1 400 0" fill="none"/>
+        <path id="d1" d="M 256 256 m -214 0 a 214 214 0 1 0 428 0" fill="none"/>
+      </defs>
+      <text class="otok" font-size="38"><textPath href="#g1" startOffset="50%" text-anchor="middle">ROWEROWY MLECZARZ</textPath></text>
+      <text class="otok" font-size="24" style="letter-spacing:3px"><textPath href="#d1" startOffset="50%" text-anchor="middle">MOBILNY SERWIS TUBELESS</textPath></text>
+      <rect x="42" y="247" width="18" height="18" fill="#f2ecda" transform="rotate(45 51 256)"/>
+      <rect x="452" y="247" width="18" height="18" fill="#f2ecda" transform="rotate(45 461 256)"/>
+      <g stroke="#28566b" fill="none" stroke-width="9">
+        <circle cx="256" cy="330" r="58"/>
+        <g stroke-width="4">
+          <line x1="204" y1="330" x2="308" y2="330"/><line x1="256" y1="278" x2="256" y2="382"/>
+          <line x1="219" y1="293" x2="293" y2="367"/><line x1="293" y1="293" x2="219" y2="367"/>
+        </g>
+      </g>
+      <g stroke="#28566b" stroke-width="6" stroke-linecap="round">
+        <line x1="256" y1="330" x2="282" y2="352"/>
+        <line x1="256" y1="330" x2="230" y2="308"/>
+      </g>
+      <rect x="271" y="348" width="22" height="8" rx="3" fill="#28566b"/>
+      <rect x="219" y="304" width="22" height="8" rx="3" fill="#28566b"/>
+      <circle cx="256" cy="330" r="10" fill="#c0392b"/>
+      <g transform="translate(215,104) scale(0.68)">
+        <path d="M38 42 L38 54 C38 64 34 72 27 82 C19 94 15 102 15 117 L15 230 C15 245 26 251 41 251 L79 251 C94 251 105 245 105 230 L105 117 C105 102 101 94 93 82 C86 72 82 64 82 54 L82 42 Z" fill="#fffdf5" stroke="#28566b" stroke-width="9"/>
+        <rect x="29" y="16" width="62" height="32" rx="7" fill="#d9b23e" stroke="#28566b" stroke-width="6"/>
+        <g stroke="#a8842a" stroke-width="3" opacity=".8">
+          <line x1="41" y1="24" x2="41" y2="44"/><line x1="51" y1="24" x2="51" y2="44"/>
+          <line x1="61" y1="24" x2="61" y2="44"/><line x1="71" y1="24" x2="71" y2="44"/>
+          <line x1="81" y1="24" x2="81" y2="44"/>
+        </g>
+        <path d="M30 110 C26 140 26 185 30 215" stroke="#dfe8ea" stroke-width="7" stroke-linecap="round" fill="none"/>
+      </g>
+      <text class="mleko-napis" x="256" y="218" font-size="30" text-anchor="middle" transform="rotate(-6 256 212)">mleko</text>
+    </svg>
+  </div>
+  <div class="teksty">
+    <div class="neon">Rowerowy Mleczarz</div>
+    <div class="sub">Mobilny serwis tubeless · Warszawa · Mleko prosto pod Twoje drzwi</div>
+  </div>
+  <div class="telefon"><small>Zadzwoń</small>☎ 512 290 356</div>
+</div>
+
+<!-- ═══ COVER FACEBOOK 820×312 ═══ -->
+<div class="baner fb">
+  <div class="emblemat">
+    <svg viewBox="0 0 512 512">
+      <style>
+        .otok2{font-family:'Oswald',sans-serif;font-weight:600;fill:#f2ecda;letter-spacing:4px}
+        .mleko-napis2{font-family:'Pacifico',cursive;fill:#c0392b}
+      </style>
+      <circle cx="256" cy="256" r="252" fill="#28566b"/>
+      <circle cx="256" cy="256" r="246" fill="none" stroke="#f2ecda" stroke-width="4"/>
+      <circle cx="256" cy="256" r="160" fill="#f2ecda"/>
+      <circle cx="256" cy="256" r="160" fill="none" stroke="#c0392b" stroke-width="5"/>
+      <circle cx="256" cy="256" r="152" fill="none" stroke="#28566b" stroke-width="2"/>
+      <defs>
+        <path id="g2" d="M 256 256 m -200 0 a 200 200 0 1 1 400 0" fill="none"/>
+        <path id="d2" d="M 256 256 m -214 0 a 214 214 0 1 0 428 0" fill="none"/>
+      </defs>
+      <text class="otok2" font-size="38"><textPath href="#g2" startOffset="50%" text-anchor="middle">ROWEROWY MLECZARZ</textPath></text>
+      <text class="otok2" font-size="24" style="letter-spacing:3px"><textPath href="#d2" startOffset="50%" text-anchor="middle">MOBILNY SERWIS TUBELESS</textPath></text>
+      <rect x="42" y="247" width="18" height="18" fill="#f2ecda" transform="rotate(45 51 256)"/>
+      <rect x="452" y="247" width="18" height="18" fill="#f2ecda" transform="rotate(45 461 256)"/>
+      <g stroke="#28566b" fill="none" stroke-width="9">
+        <circle cx="256" cy="330" r="58"/>
+        <g stroke-width="4">
+          <line x1="204" y1="330" x2="308" y2="330"/><line x1="256" y1="278" x2="256" y2="382"/>
+          <line x1="219" y1="293" x2="293" y2="367"/><line x1="293" y1="293" x2="219" y2="367"/>
+        </g>
+      </g>
+      <g stroke="#28566b" stroke-width="6" stroke-linecap="round">
+        <line x1="256" y1="330" x2="282" y2="352"/>
+        <line x1="256" y1="330" x2="230" y2="308"/>
+      </g>
+      <rect x="271" y="348" width="22" height="8" rx="3" fill="#28566b"/>
+      <rect x="219" y="304" width="22" height="8" rx="3" fill="#28566b"/>
+      <circle cx="256" cy="330" r="10" fill="#c0392b"/>
+      <g transform="translate(215,104) scale(0.68)">
+        <path d="M38 42 L38 54 C38 64 34 72 27 82 C19 94 15 102 15 117 L15 230 C15 245 26 251 41 251 L79 251 C94 251 105 245 105 230 L105 117 C105 102 101 94 93 82 C86 72 82 64 82 54 L82 42 Z" fill="#fffdf5" stroke="#28566b" stroke-width="9"/>
+        <rect x="29" y="16" width="62" height="32" rx="7" fill="#d9b23e" stroke="#28566b" stroke-width="6"/>
+        <g stroke="#a8842a" stroke-width="3" opacity=".8">
+          <line x1="41" y1="24" x2="41" y2="44"/><line x1="51" y1="24" x2="51" y2="44"/>
+          <line x1="61" y1="24" x2="61" y2="44"/><line x1="71" y1="24" x2="71" y2="44"/>
+          <line x1="81" y1="24" x2="81" y2="44"/>
+        </g>
+        <path d="M30 110 C26 140 26 185 30 215" stroke="#dfe8ea" stroke-width="7" stroke-linecap="round" fill="none"/>
+      </g>
+      <text class="mleko-napis2" x="256" y="218" font-size="30" text-anchor="middle" transform="rotate(-6 256 212)">mleko</text>
+    </svg>
+  </div>
+  <div class="teksty">
+    <div class="neon">Rowerowy Mleczarz</div>
+    <div class="sub">Mobilny serwis tubeless · Warszawa</div>
+    <div class="telefon"><small>Zadzwoń</small>☎ 512 290 356</div>
+  </div>
+</div>
+
+</body>
+</html>
