@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /baner.html
+
+Sitemap: https://bezdetki.pl/sitemap.xml
