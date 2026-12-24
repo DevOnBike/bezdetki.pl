@@ -50,6 +50,14 @@
   }
   .telefon small{display:block;font-size:13px;letter-spacing:3px;font-weight:500;opacity:.9}
   .fb .telefon{font-size:26px;padding:12px 20px;margin-top:14px;display:inline-block}
+
+  /* podgląd linku (og:image), zapisany jako og.png */
+  .og{width:1200px;height:630px;gap:44px;padding:0 60px;box-sizing:border-box}
+  .og .emblemat>svg{width:400px;height:400px}
+  .og .neon{font-size:68px;white-space:nowrap}
+  .og .sub{font-size:24px;letter-spacing:3px}
+  .og .telefon{display:inline-block}
+  .og .cena{font-family:'Oswald',sans-serif;font-weight:600;font-size:40px;color:#fff;margin:22px 0}
 </style>
 </head>
 <body>
@@ -165,7 +173,7 @@
 <!-- ═══ COVER FACEBOOK 820×312 ═══ -->
 <div class="baner fb">
   <div class="emblemat">
-    <svg viewBox="0 0 512 512">
+    <svg id="emblemat-fb" viewBox="0 0 512 512">
       <style>
         .otok2{font-family:'Oswald',sans-serif;font-weight:600;fill:#f2ecda;letter-spacing:4px}
         .mleko-napis2{font-family:'Pacifico',cursive;fill:#c0392b}
@@ -214,6 +222,17 @@
     <div class="neon">Rowerowy Mleczarz</div>
     <div class="sub">Mobilny serwis tubeless · Warszawa</div>
     <div class="telefon"><small>Zadzwoń</small>☎ 512 290 356</div>
+  </div>
+</div>
+
+<!-- ═══ PODGLĄD LINKU og:image 1200×630 (plik og.png) ═══ -->
+<div class="baner og">
+  <div class="emblemat"><svg viewBox="0 0 230 230"><use href="#emblemat-fb"/></svg></div>
+  <div class="teksty">
+    <div class="neon">Rowerowy Mleczarz</div>
+    <div class="sub">Mobilny serwis tubeless · Warszawa</div>
+    <div class="cena">269 zł za rower, dojazd w cenie</div>
+    <div class="telefon">☎ 512 290 356</div>
   </div>
 </div>
 
