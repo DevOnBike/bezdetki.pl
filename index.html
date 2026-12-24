@@ -30,7 +30,7 @@
   /* ── HERO: lamperia + neon ── */
   header{
     background:
-      linear-gradient(180deg, var(--lamperia) 0%, var(--lamperia) 86%, var(--lamperia-ciemna) 86%, var(--lamperia-ciemna) 88%, var(--lamperia) 88%);
+      linear-gradient(180deg, var(--lamperia) 0%, var(--lamperia) calc(100% - 28px), var(--lamperia-ciemna) calc(100% - 28px), var(--lamperia-ciemna) calc(100% - 16px), var(--lamperia) calc(100% - 16px));
     color:#fff;
     padding:56px 0 52px;
     border-bottom:10px solid var(--emalia);
@@ -159,6 +159,18 @@
   .pasek-tel{position:fixed;bottom:0;left:0;right:0;background:var(--czerwien);text-align:center;padding:14px;z-index:10;border-top:3px solid #fffdf5}
   .pasek-tel a{color:#fff;font-weight:700;font-size:18px;text-decoration:none;font-family:"Oswald",sans-serif;letter-spacing:1px;text-transform:uppercase}
   @media(min-width:760px){.pasek-tel{display:none}footer{padding-bottom:40px}}
+
+  /* ── cena w nagłówku ── */
+  .cena-glowna{font-size:clamp(20px,3.4vw,28px);line-height:1.35;max-width:26em;margin:18px auto 10px;color:#fff;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+  .podtytul-opis{margin-top:24px}
+  @media(max-width:600px){
+    header{padding:28px 0 52px}
+    .hero-cta{margin-top:20px}
+    .pod-neonem{letter-spacing:3px;margin-bottom:14px}
+    .butelki{margin-top:12px}
+    .butelka-duza{height:78px}
+    .butelka-mala{height:60px}
+  }
 </style>
 </head>
 <body>
@@ -214,12 +226,13 @@
       <svg class="butelka-duza" viewBox="0 0 120 260"><use href="#butelka-mleko"/></svg>
       <svg class="butelka-mala" viewBox="0 0 120 260"><use href="#butelka-mleko"/></svg>
     </div>
-    <p class="podtytul">Przyjeżdżam z całym sprzętem, zakładam tubeless, sprzątam po sobie. Ty tylko podstawiasz rower. Obsługa uprzejma, kolejek brak.</p>
-    <p class="podtytul" style="margin-top:10px">Dwa rowery pod jednym adresem: <strong>468 zł</strong>. Trzy: <strong>667 zł</strong>. Jeden przyjazd.</p>
+    <p class="cena-glowna">Bezdętki u Ciebie pod domem. <strong>269 zł za rower</strong>, dojazd w Warszawie w cenie.</p>
+    <p class="podtytul">Dwa rowery pod jednym adresem: <strong>468 zł</strong>. Trzy: <strong>667 zł</strong>. Jeden przyjazd.</p>
     <div class="hero-cta">
       <a class="btn btn-glowny" href="tel:+48512290356">☎ 512 290 356</a>
       <a class="btn btn-drugi" href="#cennik">Cennik usług</a>
     </div>
+    <p class="podtytul podtytul-opis">Przyjeżdżam z całym sprzętem, zakładam tubeless, sprzątam po sobie. Ty tylko podstawiasz rower. Obsługa uprzejma, kolejek brak.</p>
   </div>
 </header>
 
