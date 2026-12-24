@@ -195,6 +195,10 @@
     .kafel{padding:14px 16px;line-height:1.5}
     .kafel h3{margin-bottom:4px}
   }
+
+  /* ── cennik: rzadsze usługi w rozwinięciu ── */
+  .pozostale summary{cursor:pointer;font-weight:700;padding:10px 0;margin-bottom:8px;border-top:2px solid var(--tusz)}
+  @media(max-width:600px){.pieczatka{font-size:11px;letter-spacing:1px;padding:5px 8px;transform:rotate(-5deg)}}
 </style>
 </head>
 <body>
@@ -302,13 +306,16 @@
       <h3>CENNIK</h3>
       <div class="pozycja"><span class="nazwa">Konwersja na tubeless — rower (2 koła)<br><small>taśma, wentyle, mleko, osadzenie opon, test szczelności</small></span><span class="kropki"></span><span class="cena">269 zł</span></div>
       <div class="pozycja"><span class="nazwa">Konwersja — kolejny rower pod tym samym adresem<br><small>ten sam zakres</small></span><span class="kropki"></span><span class="cena">199 zł</span></div>
-      <div class="pozycja"><span class="nazwa">Konwersja jednego koła</span><span class="kropki"></span><span class="cena">169 zł</span></div>
       <div class="pozycja"><span class="nazwa">Wymiana mleka — rower<br><small>zdjęcie opony z jednej strony, usunięcie starego mleka, kontrola taśmy i wentyli, nowe mleko</small></span><span class="kropki"></span><span class="cena">129 zł</span></div>
-      <div class="pozycja"><span class="nazwa">Wymiana mleka — kolejny rower pod tym samym adresem</span><span class="kropki"></span><span class="cena">89 zł</span></div>
-      <div class="pozycja"><span class="nazwa">Dolewka przez wentyl — rower<br><small>uzupełnienie bez zdejmowania opony — tylko w kołach, które wcześniej zalałem; mleka różnych firm potrafią się zbrylać, więc przy nieznanym mleku robię wymianę</small></span><span class="kropki"></span><span class="cena">79 zł</span></div>
-      <div class="pozycja"><span class="nazwa">Montaż opon klienta na kołach tubeless<br><small>zdjęcie starych opon, czyszczenie obręczy, osadzenie nowych, nowe mleko</small></span><span class="kropki"></span><span class="cena">149 zł</span></div>
       <div class="pozycja"><span class="nazwa">Złożenie roweru z kartonu z konwersją<br><small>montaż i regulacja nowego roweru oraz pełna konwersja</small></span><span class="kropki"></span><span class="cena">399 zł</span></div>
-      <div class="pozycja"><span class="nazwa">Montaż wkładki do opony<br><small>wkładka klienta, cena za koło</small></span><span class="kropki"></span><span class="cena">60 zł</span></div>
+      <details class="pozostale">
+        <summary>Pozostałe usługi (5)</summary>
+        <div class="pozycja"><span class="nazwa">Konwersja jednego koła</span><span class="kropki"></span><span class="cena">169 zł</span></div>
+        <div class="pozycja"><span class="nazwa">Wymiana mleka — kolejny rower pod tym samym adresem</span><span class="kropki"></span><span class="cena">89 zł</span></div>
+        <div class="pozycja"><span class="nazwa">Dolewka przez wentyl — rower<br><small>uzupełnienie bez zdejmowania opony — tylko w kołach, które wcześniej zalałem; mleka różnych firm potrafią się zbrylać, więc przy nieznanym mleku robię wymianę</small></span><span class="kropki"></span><span class="cena">79 zł</span></div>
+        <div class="pozycja"><span class="nazwa">Montaż opon klienta na kołach tubeless<br><small>zdjęcie starych opon, czyszczenie obręczy, osadzenie nowych, nowe mleko</small></span><span class="kropki"></span><span class="cena">149 zł</span></div>
+        <div class="pozycja"><span class="nazwa">Montaż wkładki do opony<br><small>wkładka klienta, cena za koło</small></span><span class="kropki"></span><span class="cena">60 zł</span></div>
+      </details>
       <div class="pieczatka">Zatwierdzono · kierownik punktu</div>
     </div>
     <p class="dopisek">W cenie są: dojazd w granicach Warszawy, taśma, wentyle i mleko w ilości dobranej do opony. Dojazd poza miasto: do 15 km od granic Warszawy 40 zł, dalej 3 zł za kilometr. Dętki zostają u Ciebie jako zapas. Ceny brutto, sezon 2027. Brudne koła, stare mleko i pusty przejazd kosztują dodatkowo: <a href="#doplaty">zobacz dopłaty</a>.</p>
