@@ -183,6 +183,18 @@
   .paragraf[open] summary{border-bottom:2px solid var(--fuga)}
   .paragraf-tresc{padding:20px;scroll-margin-top:70px}
   @media(max-width:600px){.paragraf-tresc{padding:16px 14px}.paragraf .karta-cennika{padding-left:16px;padding-right:16px}}
+
+  /* ── korzyści w skrócie ── */
+  .kafelki-male{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .wiecej{margin-top:18px}
+  .wiecej p+p{margin-top:12px}
+  @media(max-width:600px){
+    section{padding:36px 0}
+    .szyld{margin-bottom:18px}
+    .kafelki{gap:12px}
+    .kafel{padding:14px 16px;line-height:1.5}
+    .kafel h3{margin-bottom:4px}
+  }
 </style>
 </head>
 <body>
@@ -252,13 +264,22 @@
 
 <section>
   <div class="wrap">
-    <span class="szyld">Dętka to przeżytek</span>
-    <p class="lead">Mniejsze ciśnienie, lepsza przyczepność, a drobne przebicia uszczelniają się same w trakcie jazdy. Dlatego w MTB dętka odeszła do lamusa. Problem w tym, że pierwsza konwersja bywa nerwowa: taśma, która nie trzyma, opona, która nie chce „strzelić", mleko na ścianach garażu.</p>
-    <div class="kafelki">
-      <div class="kafel"><h3>Bez wizyty w serwisie</h3><p>W serwisie stacjonarnym zapłacisz mniej, ale wieziesz rower przez pół miasta i czekasz na termin. Ja przyjeżdżam do Ciebie — do domu, garażu albo piwnicy — i kończę w godzinę.</p></div>
-      <div class="kafel"><h3>Sprzęt mam ze sobą</h3><p>Pompka z komorą ciśnieniową, taśmy w kilku szerokościach, wentyle, mleko. Niczego nie musisz kupować ani przygotowywać.</p></div>
-      <div class="kafel"><h3>Po robocie — porządek</h3><p>Rozkładam folię, pracuję na niej, zabieram śmieci. Zostaje rower gotowy do jazdy, nie plama na podłodze.</p></div>
+    <span class="szyld">Co zyskujesz</span>
+    <div class="kafelki kafelki-male">
+      <div class="kafel"><h3>Dętka to przeżytek</h3><p>Lepsza przyczepność, a drobne przebicia uszczelniają się same w trakcie jazdy.</p></div>
+      <div class="kafel"><h3>Bez wizyty w serwisie</h3><p>Przyjeżdżam do domu, garażu albo piwnicy i kończę w godzinę.</p></div>
+      <div class="kafel"><h3>Sprzęt mam ze sobą</h3><p>Niczego nie musisz kupować ani przygotowywać.</p></div>
+      <div class="kafel"><h3>Po robocie — porządek</h3><p>Rozkładam folię, pracuję na niej, zabieram śmieci.</p></div>
     </div>
+    <details class="paragraf wiecej">
+      <summary>Więcej szczegółów</summary>
+      <div class="paragraf-tresc">
+        <p><strong>Dętka to przeżytek.</strong> Mniejsze ciśnienie, lepsza przyczepność, a drobne przebicia uszczelniają się same w trakcie jazdy. Dlatego w MTB dętka odeszła do lamusa. Problem w tym, że pierwsza konwersja bywa nerwowa: taśma, która nie trzyma, opona, która nie chce „strzelić", mleko na ścianach garażu.</p>
+        <p><strong>Bez wizyty w serwisie.</strong> W serwisie stacjonarnym zapłacisz mniej, ale wieziesz rower przez pół miasta i czekasz na termin. Ja przyjeżdżam do Ciebie — do domu, garażu albo piwnicy — i kończę w godzinę.</p>
+        <p><strong>Sprzęt mam ze sobą.</strong> Pompka z komorą ciśnieniową, taśmy w kilku szerokościach, wentyle, mleko. Niczego nie musisz kupować ani przygotowywać.</p>
+        <p><strong>Po robocie — porządek.</strong> Rozkładam folię, pracuję na niej, zabieram śmieci. Zostaje rower gotowy do jazdy, nie plama na podłodze.</p>
+      </div>
+    </details>
   </div>
 </section>
 
