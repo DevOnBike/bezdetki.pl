@@ -124,7 +124,6 @@
   .dopisek{font-size:14px;color:#6c6453;margin-top:22px;max-width:620px;margin-left:auto;margin-right:auto;font-style:italic}
 
   /* ── regulamin punktu: listy warunków, kroki, gwarancja ── */
-  .szyld-czerwony{background:var(--czerwien);outline-color:var(--czerwien)}
   .lista{list-style:none;max-width:46em;margin-top:4px}
   .lista li{padding-left:36px;position:relative;margin-bottom:10px}
   .lista li::before{
@@ -143,7 +142,6 @@
     background:var(--papier);border:2px solid var(--emalia);border-radius:4px;max-width:46em;
     padding:16px 22px;margin:4px 0 22px;box-shadow:4px 4px 0 rgba(40,86,107,.22);font-weight:600;
   }
-  .podrozdzial{margin-top:44px}
 
   .omnie p{max-width:44em;margin-bottom:12px}
   a.kanal{color:var(--czerwien);font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
@@ -178,6 +176,13 @@
   .btn-sms small{display:block;font-size:14px;font-weight:500;letter-spacing:.5px;text-transform:none}
   .btn-maly{padding:8px 14px;font-size:14px;color:#fff;text-decoration:underline;text-underline-offset:4px}
   .btn-ciemny{color:var(--emalia);border:2px solid var(--emalia)}
+
+  /* ── regulamin punktu: bloki zwijane ── */
+  .paragraf{background:var(--papier);border:2px solid var(--emalia);border-radius:4px;margin-bottom:12px;max-width:760px}
+  .paragraf summary{cursor:pointer;padding:14px 20px;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:2px;font-size:17px;font-weight:500;color:var(--emalia)}
+  .paragraf[open] summary{border-bottom:2px solid var(--fuga)}
+  .paragraf-tresc{padding:20px;scroll-margin-top:70px}
+  @media(max-width:600px){.paragraf-tresc{padding:16px 14px}.paragraf .karta-cennika{padding-left:16px;padding-right:16px}}
 </style>
 </head>
 <body>
@@ -285,7 +290,7 @@
       <div class="pozycja"><span class="nazwa">Montaż wkładki do opony<br><small>wkładka klienta, cena za koło</small></span><span class="kropki"></span><span class="cena">60 zł</span></div>
       <div class="pieczatka">Zatwierdzono · kierownik punktu</div>
     </div>
-    <p class="dopisek">W cenie są: dojazd w granicach Warszawy, taśma, wentyle i mleko w ilości dobranej do opony. Dojazd poza miasto: do 15 km od granic Warszawy 40 zł, dalej 3 zł za kilometr. Dętki zostają u Ciebie jako zapas. Ceny brutto, sezon 2027.</p>
+    <p class="dopisek">W cenie są: dojazd w granicach Warszawy, taśma, wentyle i mleko w ilości dobranej do opony. Dojazd poza miasto: do 15 km od granic Warszawy 40 zł, dalej 3 zł za kilometr. Dętki zostają u Ciebie jako zapas. Ceny brutto, sezon 2027. Brudne koła, stare mleko i pusty przejazd kosztują dodatkowo: <a href="#doplaty">zobacz dopłaty</a>.</p>
     <div class="hero-cta">
       <a class="btn btn-glowny btn-sms" href="sms:+48512290356?&amp;body=Dzie%C5%84%20dobry%2C%20prosz%C4%99%20o%20sprawdzenie%20k%C3%B3%C5%82%20pod%20bezd%C4%99tki.%20Za%C5%82%C4%85czam%203%20zdj%C4%99cia%3A%0A1.%20napis%20na%20obr%C4%99czy%20%28model%20i%20oznaczenie%29%0A2.%20bok%20opony%20%28model%20i%20rozmiar%29%0A3.%20ca%C5%82e%20ko%C5%82o%0AAdres%20i%20miejsce%20do%20pracy%3A%20%0ACzy%20w%20ko%C5%82ach%20by%C5%82o%20ju%C5%BC%20mleko%20i%20kiedy%3A%20">Wyślij 3 zdjęcia kół.<small>Odpiszę, czy się da i za ile.</small></a>
       <a class="btn btn-ciemny" href="tel:+48512290356">☎ 512 290 356</a>
@@ -294,8 +299,21 @@
 </section>
 
 <section>
+  <div class="wrap omnie">
+    <span class="szyld">Kierownik punktu</span>
+    <p>Cześć, jestem <a class="kanal" href="https://www.youtube.com/@dev-on-bike" target="_blank" rel="noopener">DevOnBike</a>. Na rowerach górskich jeżdżę od lat, czasem się ścigam, a swoje rowery serwisuję sam — od wymiany mleka po pełne przeglądy. Tubelessy zakładałem tyle razy, że robię to szybciej, niż zaparzysz kawę (którą chętnie przyjmę — plujka też może być).</p>
+    <p>Po robocie dostaniesz porządną, pisemną rozpiskę tego, co zostało zrobione i co wlałem do kół, ze zdjęciami przed i po. Na obręczy zostaje naklejka z nazwą mleka, ilością i datą — bez zgadywania za pół roku „jakie to było mleko".</p>
+    <div style="text-align:center;margin-top:30px"><span class="szyld">Jednoosobowa Spółdzielnia Usług Tubelessowych</span></div>
+  </div>
+</section>
+
+<section class="glazura" id="regulamin">
   <div class="wrap">
-    <div style="text-align:center"><span class="szyld">Dopłaty</span></div>
+    <span class="szyld">Regulamin punktu</span>
+    <p class="lead">Koła kwalifikuję wcześniej po zdjęciach. Pracuję na czystych kołach i przy temperaturze od ok. 10°C. Płacisz po usłudze, BLIK-iem albo gotówką.</p>
+    <details class="paragraf">
+      <summary>Dopłaty</summary>
+      <div class="paragraf-tresc" id="doplaty">
     <p class="lead" style="margin-left:auto;margin-right:auto;text-align:center">Dopłaty dotyczą brudnych kół, starego mleka, dojazdu poza Warszawę i pustych przejazdów. Każdą potwierdzam przed rozpoczęciem pracy.</p>
     <div class="karta-cennika">
       <h3>DOPŁATY</h3>
@@ -308,12 +326,11 @@
       <div class="pozycja"><span class="nazwa">Pusty przejazd<br><small>rower nie spełnia warunków, a jego stan różni się od zdjęć</small></span><span class="kropki"></span><span class="cena">80 zł</span></div>
       <div class="pozycja"><span class="nazwa">Opona nie daje się osadzić<br><small>po 30 minutach prób wracają dętki, płacisz tylko dojazd</small></span><span class="kropki"></span><span class="cena">80 zł</span></div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="szyld">Warunki przyjęcia roweru</span>
+      </div>
+    </details>
+    <details class="paragraf">
+      <summary>Warunki przyjęcia roweru</summary>
+      <div class="paragraf-tresc" id="warunki">
     <p class="lead">Usługę wykonuję tylko wtedy, gdy rower spełnia wszystkie poniższe warunki.</p>
     <ul class="lista">
       <li><strong>Typ roweru:</strong> MTB, gravel albo trekking na oponach o szerokości od 32 mm.</li>
@@ -326,8 +343,11 @@
       <li><strong>Miejsce pracy:</strong> około 2 × 2 m z dobrym światłem, najlepiej garaż, balkon, podwórko albo komórka lokatorska. W mieszkaniu pracuję na macie.</li>
       <li><strong>Temperatura:</strong> co najmniej około 10°C, bo na zimnej obręczy taśma słabo się klei.</li>
     </ul>
-    <div class="podrozdzial">
-      <span class="szyld szyld-czerwony">Kiedy odmawiam</span>
+      </div>
+    </details>
+    <details class="paragraf">
+      <summary>Kiedy odmawiam</summary>
+      <div class="paragraf-tresc" id="odmowy">
       <p class="lead">Odmowa po obejrzeniu zdjęć nic nie kosztuje. Odmowa na miejscu kosztuje 80 zł, jeśli stan roweru różni się od zdjęć.</p>
       <ul class="lista lista-odmowy">
         <li>Obręcz albo opona bez oznaczenia tubeless. Nie robię przeróbek na samą taśmę ani na przeciętą dętkę.</li>
@@ -340,13 +360,11 @@
         <li>Zapieczone osie albo zaciski, których nie da się odkręcić bez ryzyka uszkodzenia.</li>
         <li>Brak miejsca do pracy albo temperatura poniżej około 10°C bez ogrzewanego pomieszczenia.</li>
       </ul>
-    </div>
-  </div>
-</section>
-
-<section class="glazura">
-  <div class="wrap">
-    <span class="szyld">Przed przyjazdem</span>
+      </div>
+    </details>
+    <details class="paragraf">
+      <summary>Przed przyjazdem</summary>
+      <div class="paragraf-tresc" id="przed-przyjazdem">
     <p class="lead">Cenę i termin potwierdzam dopiero po zdjęciach. Wyślij:</p>
     <ol class="kroki">
       <li>Zdjęcie napisu na obręczy z modelem i oznaczeniem.</li>
@@ -355,8 +373,11 @@
       <li>Adres i informację, gdzie można pracować.</li>
       <li>Informację, czy w kołach było już mleko i kiedy je wlano.</li>
     </ol>
-    <div class="podrozdzial">
-      <span class="szyld">Gwarancja i zasady</span>
+      </div>
+    </details>
+    <details class="paragraf">
+      <summary>Gwarancja i zasady</summary>
+      <div class="paragraf-tresc" id="gwarancja">
       <div class="ramka-gwarancja">Gwarancja szczelności obejmuje moją pracę: taśmę, osadzenie wentyla i osadzenie opony. Poprawka jest bezpłatna przez 7 dni od usługi, jeśli koło traci więcej niż 0,5 bara na dobę.</div>
       <ul class="lista lista-zasady">
         <li><strong>Czego gwarancja nie obejmuje:</strong> przebić i rozcięć powstałych po usłudze, uszkodzeń obręczy i opony, naturalnego wysychania mleka oraz materiałów dostarczonych przez klienta.</li>
@@ -370,16 +391,8 @@
         <li><strong>Płatność:</strong> po usłudze, BLIK albo gotówka.</li>
         <li><strong>Uczciwie:</strong> tubeless zmniejsza ryzyko przebicia, ale go nie eliminuje. Gwarancja nie ogranicza uprawnień, które masz z ustawy.</li>
       </ul>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap omnie">
-    <span class="szyld">Kierownik punktu</span>
-    <p>Cześć, jestem <a class="kanal" href="https://www.youtube.com/@dev-on-bike" target="_blank" rel="noopener">DevOnBike</a>. Na rowerach górskich jeżdżę od lat, czasem się ścigam, a swoje rowery serwisuję sam — od wymiany mleka po pełne przeglądy. Tubelessy zakładałem tyle razy, że robię to szybciej, niż zaparzysz kawę (którą chętnie przyjmę — plujka też może być).</p>
-    <p>Po robocie dostaniesz porządną, pisemną rozpiskę tego, co zostało zrobione i co wlałem do kół, ze zdjęciami przed i po. Na obręczy zostaje naklejka z nazwą mleka, ilością i datą — bez zgadywania za pół roku „jakie to było mleko".</p>
-    <div style="text-align:center;margin-top:30px"><span class="szyld">Jednoosobowa Spółdzielnia Usług Tubelessowych</span></div>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -400,6 +413,17 @@
 </footer>
 
 <div class="pasek-tel"><a href="tel:+48512290356">☎ Zadzwoń: 512 290 356</a></div>
+
+<script>
+  // Starsze przeglądarki nie rozwijają <details> po wejściu w kotwicę, więc robimy to sami.
+  function rozwin(){
+    var cel = location.hash && document.getElementById(location.hash.slice(1));
+    var blok = cel && cel.closest('details');
+    if (blok && !blok.open) { blok.open = true; cel.scrollIntoView(); }
+  }
+  addEventListener('hashchange', rozwin);
+  rozwin();
+</script>
 
 </body>
 </html>
