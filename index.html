@@ -165,8 +165,9 @@
   .kontakt-duzy{font-family:"Oswald",sans-serif;font-size:clamp(22px,4vw,30px);font-weight:600;margin:12px 0;letter-spacing:1px}
   .spoldzielnia{font-family:"Courier Prime",monospace;font-size:13px;opacity:.75;margin-top:18px}
 
-  .pasek-tel{position:fixed;bottom:0;left:0;right:0;background:var(--czerwien);text-align:center;padding:14px;z-index:10;border-top:3px solid #fffdf5}
-  .pasek-tel a{color:#fff;font-weight:700;font-size:18px;text-decoration:none;font-family:"Oswald",sans-serif;letter-spacing:1px;text-transform:uppercase}
+  .pasek-tel{position:fixed;bottom:0;left:0;right:0;background:var(--czerwien);text-align:center;display:flex;z-index:10;border-top:3px solid #fffdf5}
+  .pasek-tel a+a{border-left:2px solid rgba(255,253,245,.6)}
+  .pasek-tel a{flex:1;padding:14px 6px;color:#fff;font-weight:700;font-size:18px;text-decoration:none;font-family:"Oswald",sans-serif;letter-spacing:1px;text-transform:uppercase}
   @media(min-width:760px){.pasek-tel{display:none}footer{padding-bottom:40px}}
 
   /* ── cena w nagłówku ── */
@@ -248,6 +249,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Po 30 minutach prób zakładam z powrotem dętki. Jeśli zakwalifikowałem koła po zdjęciach, a opona się nie osadzi, nie płacisz nic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jakie mleko wlewasz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mleko uznanego producenta, dobrane do typu roweru i ciśnienia. Konkretny produkt podaję przed usługą i wpisuję do rozpiski, którą dostajesz."
       }
     },
     {
@@ -465,6 +474,10 @@
       <div class="paragraf-tresc"><p>Po 30 minutach prób zakładam z powrotem dętki. Jeśli zakwalifikowałem koła po zdjęciach, a opona się nie osadzi, nie płacisz nic.</p></div>
     </details>
     <details class="paragraf">
+      <summary>Jakie mleko wlewasz?</summary>
+      <div class="paragraf-tresc"><p>Mleko uznanego producenta, dobrane do typu roweru i ciśnienia. Konkretny produkt podaję przed usługą i wpisuję do rozpiski, którą dostajesz.</p></div>
+    </details>
+    <details class="paragraf">
       <summary>Jak często wymieniać mleko?</summary>
       <div class="paragraf-tresc"><p>Co 4–6 miesięcy. Przypomnę się, gdy przyjdzie czas na uzupełnienie.</p></div>
     </details>
@@ -487,6 +500,7 @@
 <section id="regulamin">
   <div class="wrap">
     <span class="szyld">Regulamin punktu</span>
+    <p class="lead"><strong>Nie musisz znać oznaczeń obręczy. Wyślij 3 zdjęcia, a bezpłatnie sprawdzę przed przyjazdem, czy koła się nadają.</strong></p>
     <p class="lead">Koła kwalifikuję wcześniej po zdjęciach. Pracuję na czystych kołach i przy temperaturze od ok. 10°C. Płacisz po usłudze, BLIK-iem albo przelewem.</p>
     <details class="paragraf">
       <summary>Dopłaty</summary>
@@ -551,6 +565,10 @@
       <li>Adres i informację, gdzie można pracować.</li>
       <li>Informację, czy w kołach było już mleko i kiedy je wlano.</li>
     </ol>
+    <div class="hero-cta hero-cta-lewo">
+      <a class="btn btn-glowny btn-sms" href="sms:+48512290356?&amp;body=Dzie%C5%84%20dobry%2C%20prosz%C4%99%20o%20sprawdzenie%20k%C3%B3%C5%82%20pod%20bezd%C4%99tki.%20Za%C5%82%C4%85czam%203%20zdj%C4%99cia%3A%0A1.%20napis%20na%20obr%C4%99czy%20%28model%20i%20oznaczenie%29%0A2.%20bok%20opony%20%28model%20i%20rozmiar%29%0A3.%20ca%C5%82e%20ko%C5%82o%0AAdres%20i%20miejsce%20do%20pracy%3A%20%0ACzy%20w%20ko%C5%82ach%20by%C5%82o%20ju%C5%BC%20mleko%20i%20kiedy%3A%20">Wyślij zdjęcia SMS-em</a>
+      <a class="btn btn-ciemny" href="https://wa.me/48512290356?text=Dzie%C5%84%20dobry%2C%20prosz%C4%99%20o%20sprawdzenie%20k%C3%B3%C5%82%20pod%20bezd%C4%99tki.%20Zaraz%20wy%C5%9Bl%C4%99%203%20zdj%C4%99cia%3A%20napis%20na%20obr%C4%99czy%2C%20bok%20opony%20i%20ca%C5%82e%20ko%C5%82o." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
       </div>
     </details>
     <details class="paragraf">
@@ -590,7 +608,7 @@
   </div>
 </footer>
 
-<div class="pasek-tel"><a href="tel:+48512290356">☎ Zadzwoń: 512 290 356</a></div>
+<div class="pasek-tel"><a href="sms:+48512290356?&amp;body=Dzie%C5%84%20dobry%2C%20prosz%C4%99%20o%20sprawdzenie%20k%C3%B3%C5%82%20pod%20bezd%C4%99tki.%20Za%C5%82%C4%85czam%203%20zdj%C4%99cia%3A%0A1.%20napis%20na%20obr%C4%99czy%20%28model%20i%20oznaczenie%29%0A2.%20bok%20opony%20%28model%20i%20rozmiar%29%0A3.%20ca%C5%82e%20ko%C5%82o%0AAdres%20i%20miejsce%20do%20pracy%3A%20%0ACzy%20w%20ko%C5%82ach%20by%C5%82o%20ju%C5%BC%20mleko%20i%20kiedy%3A%20">✉ Wyślij zdjęcia</a><a href="tel:+48512290356">☎ Zadzwoń</a></div>
 
 <script>
   // Starsze przeglądarki nie rozwijają <details> po wejściu w kotwicę, więc robimy to sami.
